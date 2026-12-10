@@ -13,7 +13,7 @@
 ## 新版波猫商店Plus版
 
 新版plus 波猫商店 限时优惠价 需要的小伙伴可联系我。
-官网地址 [buykjzh.com](https://bomaos.com/)
+官网地址 [bomaos.com](https://bomaos.com/)
 
 联系方式QQ群：441322649
 
