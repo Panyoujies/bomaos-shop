@@ -6,19 +6,16 @@
 <a href="http://mp.baomidou.com"><img src="https://img.shields.io/badge/mybatis--plus-3.0-blue.svg" alt="mybatis-plus"></a>
 <img alt="shiro" src="https://img.shields.io/badge/Shiro-1.3.0-yellow">
 <br><br>
-<a href="http://blog.bomaos.com/post/11" target="_blank">部署文档</a>&nbsp;&nbsp;
-<a href="https://free.bomaos.com" target="_blank">演示地址</a>
+<a href="https://bomaos.com/post/11" target="_blank">部署文档</a>&nbsp;&nbsp;
+<a href="[https://free.bomaos.com](https://bomaos.com/)" target="_blank">官网地址</a>
 </p>
 
 ## 新版波猫商店Plus版
 
-新版plus 波猫商店 限时优惠价 499 需要的小伙伴可联系我。
-演示地址 buykjzh.com
-后台地址 admin.buykjzh.com
-用户名：test
-密码：test1
+新版plus 波猫商店 限时优惠价 需要的小伙伴可联系我。
+官网地址 [buykjzh.com](https://bomaos.com/)
 
-联系方式：1724962375
+联系方式QQ群：441322649
 
 ## 🙋 仅供学习参考、不可用于违法用途。
 
