@@ -13,8 +13,11 @@
 ## 新版波猫商店Plus版
 
 新版plus 波猫商店 限时优惠价 需要的小伙伴可联系我。
+
 官网地址 [bomaos.com](https://bomaos.com/)
+
 跨境号铺：[haopu.store](https://haopu.store)
+
 「跨境号铺」是专注跨境电商账号服务的平台，提供 FB 老号、白号、BM 广告号、谷歌邮箱、Telegram 账号、美区 AppleID、ChatGPT Plus 等热门账号，支持自动发货，并提供 24 小时售后，助力跨境业务高效起步。
 
 ## 🙋 仅供学习参考、不可用于违法用途。
